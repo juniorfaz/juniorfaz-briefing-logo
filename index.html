@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171717" />
+  <title>Briefing de Logomarca | JuniorFaz</title>
+  <link rel="icon" href="Favicon Junior Faz.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="overrides.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <img src="Logo fundo escuro Junior Faz.png" alt="JuniorFaz" class="brand" />
+    <div class="save-status"><span class="save-dot"></span><span id="saveText">Salvo automaticamente</span></div>
+  </header>
+
+  <main class="shell">
+    <section class="intro" id="intro">
+      <div class="eyebrow"><span>✦</span> Vamos criar algo único</div>
+      <h1>Sua marca começa<br /><em>com uma boa história.</em></h1>
+      <p>Este briefing nos ajuda a entender o seu negócio e transformar suas ideias em uma identidade visual autêntica. Responda com calma — leva cerca de 6 minutos.</p>
+      <div class="intro-points">
+        <div><strong>01</strong><span>Uma pergunta<br />por vez</span></div>
+        <div><strong>02</strong><span>Respostas salvas<br />neste dispositivo</span></div>
+        <div><strong>03</strong><span>Revise antes<br />de enviar</span></div>
+      </div>
+      <button class="btn primary" id="startBtn">Começar meu briefing <span>→</span></button>
+      <button class="text-btn hidden" id="resumeBtn">Continuar de onde parei</button>
+    </section>
+
+    <section class="form-wrap hidden" id="formWrap">
+      <div class="progress-meta"><span id="stepLabel">Etapa 1 de 10</span></div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <form id="briefingForm" novalidate>
+        <div class="step active" data-title="Sobre você">
+          <span class="question-number">01</span><h2>Primeiro, vamos nos conhecer.</h2><p class="hint">Assim sabemos com quem falar durante o projeto.</p>
+          <div class="grid two"><label>Seu nome <b>*</b><input name="nomeCliente" autocomplete="name" required placeholder="Como podemos chamar você?" /></label><label>WhatsApp <b>*</b><input name="whatsapp" inputmode="tel" required placeholder="(00) 00000-0000" /></label></div>
+          <label>E-mail <span>(opcional)</span><input name="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br" /></label>
+        </div>
+        <div class="step" data-title="A marca">
+          <span class="question-number">02</span><h2>Qual é o nome da sua marca?</h2><p class="hint">Escreva exatamente como deseja que apareça na logomarca.</p>
+          <label>Nome da empresa, marca ou produto <b>*</b><input name="nomeMarca" required placeholder="Ex.: Shopping Caldas" /></label>
+          <label>Slogan <span>(se houver)</span><input name="slogan" placeholder="Ex.: Sempre perto de você" /></label>
+          <label>O nome tem algum significado especial? <span>(opcional)</span><textarea name="significadoNome" rows="3" placeholder="Conte a origem ou a história por trás do nome"></textarea></label>
+        </div>
+        <div class="step" data-title="O negócio">
+          <span class="question-number">03</span><h2>Conte um pouco sobre o seu negócio.</h2><p class="hint">Imagine que está explicando sua empresa para alguém que ainda não a conhece.</p>
+          <label>O que a empresa faz? <b>*</b><textarea name="sobreNegocio" required rows="5" placeholder="Quais produtos ou serviços oferece? Em que segmento atua?"></textarea></label>
+          <label>Quais são os principais diferenciais? <b>*</b><textarea name="diferenciais" required rows="4" placeholder="Por que um cliente escolheria sua empresa?"></textarea></label>
+        </div>
+        <div class="step" data-title="Essência">
+          <span class="question-number">04</span><h2>O que move a sua marca?</h2><p class="hint">Não precisa usar palavras formais. Conte o que você acredita e quer construir.</p>
+          <label>Missão e propósito <b>*</b><textarea name="missao" required rows="4" placeholder="Que impacto sua empresa quer gerar?"></textarea></label>
+          <label>Valores mais importantes <b>*</b><input name="valores" required placeholder="Ex.: confiança, inovação, proximidade, sustentabilidade" /></label>
+          <label>Onde deseja chegar nos próximos anos? <span>(opcional)</span><textarea name="visao" rows="3" placeholder="Sua visão de futuro para a marca"></textarea></label>
+        </div>
+        <div class="step" data-title="Público">
+          <span class="question-number">05</span><h2>Com quem a marca precisa conversar?</h2><p class="hint">Descreva o cliente ideal: idade, localização, interesses, rotina ou comportamento.</p>
+          <label>Seu público-alvo <b>*</b><textarea name="publico" required rows="5" placeholder="Ex.: mulheres de 25 a 45 anos, da região de Fortaleza, que valorizam..."></textarea></label>
+          <label>Qual sentimento esse público deve ter ao ver sua marca? <b>*</b><input name="sentimento" required placeholder="Ex.: confiança, desejo, segurança, alegria" /></label>
+        </div>
+        <div class="step" data-title="Personalidade">
+          <span class="question-number">06</span><h2>Se a sua marca fosse uma pessoa...</h2><p class="hint">Escolha até 5 características que combinam com ela.</p>
+          <div class="chips" data-max="5">
+            <label><input type="checkbox" name="personalidade" value="Moderna" /><span>Moderna</span></label><label><input type="checkbox" name="personalidade" value="Elegante" /><span>Elegante</span></label><label><input type="checkbox" name="personalidade" value="Divertida" /><span>Divertida</span></label><label><input type="checkbox" name="personalidade" value="Sofisticada" /><span>Sofisticada</span></label><label><input type="checkbox" name="personalidade" value="Acolhedora" /><span>Acolhedora</span></label><label><input type="checkbox" name="personalidade" value="Ousada" /><span>Ousada</span></label><label><input type="checkbox" name="personalidade" value="Confiável" /><span>Confiável</span></label><label><input type="checkbox" name="personalidade" value="Minimalista" /><span>Minimalista</span></label><label><input type="checkbox" name="personalidade" value="Artesanal" /><span>Artesanal</span></label><label><input type="checkbox" name="personalidade" value="Tecnológica" /><span>Tecnológica</span></label>
+          </div>
+          <label class="top-gap">Outra característica <span>(opcional)</span><input name="outraPersonalidade" placeholder="Digite uma palavra" /></label>
+        </div>
+        <div class="step" data-title="Visual">
+          <span class="question-number">07</span><h2>Que caminho visual você imagina?</h2><p class="hint">Não se preocupe com termos técnicos — suas preferências já ajudam muito.</p>
+          <label>Cores que gostaria de usar <span>(opcional)</span><input name="coresDesejadas" placeholder="Ex.: verde escuro, dourado e branco" /></label>
+          <label>Cores que não gostaria de usar <span>(opcional)</span><input name="coresEvitar" placeholder="Ex.: rosa e laranja" /></label>
+          <fieldset><legend>Qual estilo mais combina? <b>*</b></legend><div class="radio-cards"><label><input type="radio" name="estilo" value="Minimalista" required /><span><i>○</i><strong>Minimalista</strong><small>Simples e essencial</small></span></label><label><input type="radio" name="estilo" value="Moderno" /><span><i>◇</i><strong>Moderno</strong><small>Atual e marcante</small></span></label><label><input type="radio" name="estilo" value="Clássico" /><span><i>✦</i><strong>Clássico</strong><small>Tradicional e elegante</small></span></label><label><input type="radio" name="estilo" value="Criativo" /><span><i>✺</i><strong>Criativo</strong><small>Original e expressivo</small></span></label></div></fieldset>
+        </div>
+        <div class="step" data-title="Aplicações">
+          <span class="question-number">08</span><h2>Onde a sua marca será vista?</h2><p class="hint">Selecione todas as aplicações previstas. Isso orienta a versatilidade da criação.</p>
+          <div class="check-list required-group">
+            <label><input type="checkbox" name="aplicacoes" value="Redes sociais" /><span>Redes sociais</span></label><label><input type="checkbox" name="aplicacoes" value="Site ou aplicativo" /><span>Site ou aplicativo</span></label><label><input type="checkbox" name="aplicacoes" value="Cartão e papelaria" /><span>Cartão e papelaria</span></label><label><input type="checkbox" name="aplicacoes" value="Fachada e placas" /><span>Fachada e placas</span></label><label><input type="checkbox" name="aplicacoes" value="Uniformes" /><span>Uniformes</span></label><label><input type="checkbox" name="aplicacoes" value="Embalagens" /><span>Embalagens</span></label><label><input type="checkbox" name="aplicacoes" value="Veículos" /><span>Veículos</span></label><label><input type="checkbox" name="aplicacoes" value="Material impresso" /><span>Material impresso</span></label>
+          </div>
+          <label class="top-gap">Outros usos <span>(opcional)</span><input name="outrosUsos" placeholder="Conte onde mais a marca será aplicada" /></label>
+        </div>
+        <div class="step" data-title="Referências">
+          <span class="question-number">09</span><h2>Quais referências inspiram você?</h2><p class="hint">Pode ser uma marca, perfil, site ou estilo. Diga também o que chamou sua atenção.</p>
+          <label>Referências visuais <span>(opcional)</span><textarea name="referencias" rows="5" placeholder="Ex.: gosto da marca X pela tipografia e da marca Y pelas cores. Links também são bem-vindos."></textarea></label>
+          <label>Existe algum símbolo ou elemento que gostaria de incluir? <span>(opcional)</span><input name="simbolos" placeholder="Ex.: folha, monograma, animal, objeto" /></label>
+          <label>Há algo que devemos evitar? <span>(opcional)</span><textarea name="evitar" rows="3" placeholder="Símbolos, estilos ou ideias que não representam sua marca"></textarea></label>
+        </div>
+        <div class="step" data-title="Finalização">
+          <span class="question-number">10</span><h2>Para fechar, mais algum detalhe?</h2><p class="hint">Este é o espaço para contar qualquer informação que não apareceu nas etapas anteriores.</p>
+          <label>Observações finais <span>(opcional)</span><textarea name="observacoes" rows="6" placeholder="Conte expectativas, prazos importantes ou qualquer outra consideração"></textarea></label>
+          <div class="notice"><span>💡</span><p><strong>Tem imagens para enviar?</strong><br />Após abrir o WhatsApp, anexe suas referências diretamente na conversa.</p></div>
+        </div>
+        <div class="actions"><button type="button" class="btn back-button" id="backBtn" aria-label="Voltar">← <span>Voltar</span></button><button type="button" class="btn primary" id="nextBtn">Continuar <span>→</span></button><small>Pressione Enter ↵</small></div>
+      </form>
+    </section>
+
+    <section class="review hidden" id="review">
+      <div class="eyebrow"><span>✓</span> Briefing preenchido</div><h1>Revise suas respostas.</h1><p>Confira tudo com atenção. Se precisar, volte e edite antes de enviar.</p>
+      <div id="summary"></div>
+      <label class="confirm"><input type="checkbox" id="confirmCheck" /><span>Revisei as informações e confirmo que estão corretas.</span></label>
+      <div class="review-actions"><button class="btn secondary" id="editBtn">← Editar respostas</button><button class="btn whatsapp" id="sendBtn" disabled><span class="wa-icon">●</span> Enviar pelo WhatsApp</button></div>
+      <button class="text-btn" id="downloadBtn">Baixar uma cópia das respostas</button>
+    </section>
+  </main>
+  <footer>Briefing de identidade visual <span>•</span> JuniorFaz © <span id="year"></span></footer>
+  <script src="script.js"></script>
+</body>
+</html>

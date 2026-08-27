@@ -1,0 +1,35 @@
+.progress-meta {
+  justify-content: flex-end;
+}
+
+.actions {
+  gap: 12px;
+}
+
+.actions .back-button {
+  min-width: 118px;
+  background: transparent;
+  color: #aaa;
+  border: 1px solid var(--line);
+}
+
+.actions .back-button:hover {
+  color: #fff;
+  background: #222;
+  border-color: #666;
+}
+
+.actions small {
+  margin-left: 6px;
+}
+
+@media (max-width: 650px) {
+  .actions {
+    display: grid;
+    grid-template-columns: auto 1fr;
+  }
+
+  .actions .back-button {
+    min-width: 104px;
+  }
+}
