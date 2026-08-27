@@ -23,6 +23,106 @@
   margin-left: 6px;
 }
 
+.portfolio-link {
+  width: fit-content;
+  max-width: 100%;
+  margin: -20px auto 28px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #aaa;
+  text-align: left;
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  transition: .2s ease;
+}
+
+.portfolio-link:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, .025);
+  border-color: var(--line);
+}
+
+.portfolio-link .instagram-mark {
+  color: var(--yellow);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.portfolio-link small,
+.portfolio-link strong {
+  display: block;
+}
+
+.portfolio-link small {
+  color: #70706d;
+  font-size: 9px;
+  margin-bottom: 2px;
+}
+
+.portfolio-link strong {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.portfolio-link .external-arrow {
+  color: #666;
+  font-size: 14px;
+}
+
+.inspiration-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: -14px 0 28px;
+  padding: 14px 16px;
+  color: #aaa;
+  background: rgba(255, 242, 0, .035);
+  border: 1px solid rgba(255, 242, 0, .12);
+  border-radius: 9px;
+  text-decoration: none;
+  transition: .2s ease;
+}
+
+.inspiration-link:hover {
+  background: rgba(255, 242, 0, .07);
+  border-color: rgba(255, 242, 0, .25);
+}
+
+.inspiration-link > span,
+.inspiration-link > b {
+  color: var(--yellow);
+  font-size: 18px;
+}
+
+.inspiration-link > b {
+  margin-left: auto;
+  font-size: 13px;
+}
+
+.inspiration-link p {
+  margin: 0;
+}
+
+.inspiration-link small,
+.inspiration-link strong {
+  display: block;
+}
+
+.inspiration-link small {
+  color: #777;
+  font-size: 9px;
+  margin-bottom: 3px;
+}
+
+.inspiration-link strong {
+  color: #ccc;
+  font-size: 11px;
+  font-weight: 600;
+}
+
 @media (max-width: 650px) {
   .actions {
     display: grid;
